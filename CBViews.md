@@ -1,3 +1,4 @@
+## CBView
 Forget about writing the tedious layer.[attribute] code when you want to give your views a little style. Round those corners, add a border, event drop some shadow all from the storyboard/IB inspector.
 
 cornerRadius : Round the corners of the view to whatever radius you wish
