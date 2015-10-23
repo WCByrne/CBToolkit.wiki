@@ -21,14 +21,6 @@ For example, to add a `CBProgressView` just drop in a UIVIew, open the attribute
 And if you really have the urge to type, you can always create CBToolkit views progamatically just like anything else. 
 
 
-<h1>Docs</h1>
-[View the full docs](https://github.com/WCByrne/CBToolkit/wiki)
-<br />
-[Example app video](https://www.youtube.com/watch?v=AZnW26m93jc)
-
-An example app is included in the repository to show you how some examples of how you can use CBToolkit in your app.
-
-
 <h1>Views</h1>
 
 * `CBView` : Round those corners, add a border, event drop some shadow all from the storyboard/IB inspector.
